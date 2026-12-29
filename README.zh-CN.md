@@ -2,6 +2,15 @@
 
 > ## 🌐 [👉 Switch to English README](README.md)
 
+<!-- 粘贴到 README.zh-CN.md（v0.1.2）顶部语言切换按钮下方。不要用本机 v0.1.0 的 README 整文件覆盖。 -->
+
+![DeepSeek Harness 中的 Downloader Bridge 设置页（演示数据）](docs/screenshots/settings.png)
+
+![downloader-bridge 命令行输出（演示）](docs/screenshots/cli.png)
+
+设置页内嵌于 DeepSeek Harness；同一桥接器也可作为 MCP 服务与命令行使用。截图为虚构演示数据。版本记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+
 
 [English](README.md) · MIT · Windows 优先 · Node.js 22.18.0 或更高版本
 

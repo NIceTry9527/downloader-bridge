@@ -2,6 +2,15 @@
 
 > ## 🌐 [👉 点击切换到中文版 README](README.zh-CN.md)
 
+<!-- Paste directly below the language-switch button at the top of README.md (v0.1.2). Do not replace the whole file with the local v0.1.0 README. -->
+
+![Downloader Bridge settings page in DeepSeek Harness (demo data)](docs/screenshots/settings.png)
+
+![downloader-bridge CLI output (demo)](docs/screenshots/cli.png)
+
+The settings page lives inside DeepSeek Harness; the same bridge is available as an MCP server and a CLI. Screenshots use fictional demo data. See [CHANGELOG.md](CHANGELOG.md) for release notes.
+
+
 
 [简体中文](README.zh-CN.md) · MIT · Windows first · Node.js 22.18.0 or newer
 
