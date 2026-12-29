@@ -1,5 +1,8 @@
 # downloader-bridge 0.1.2
 
+> ## 🌐 [👉 Switch to English README](README.md)
+
+
 [English](README.md) · MIT · Windows 优先 · Node.js 22.18.0 或更高版本
 
 把用户明确提供的下载地址交给本机已安装的下载器。一个包提供标准 MCP stdio 服务、命令行和 DeepSeek Harness 插件。首次使用默认手动确认，历史默认关闭。没有内置下载引擎，也不启动外部设置面板。

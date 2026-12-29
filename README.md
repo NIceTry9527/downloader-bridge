@@ -1,5 +1,8 @@
 # downloader-bridge 0.1.2
 
+> ## 🌐 [👉 点击切换到中文版 README](README.zh-CN.md)
+
+
 [简体中文](README.zh-CN.md) · MIT · Windows first · Node.js 22.18.0 or newer
 
 Send explicit download requests to local applications you already have. A single package supplies a standard MCP stdio server, a CLI and a DeepSeek Harness plugin. Approval is manual by default. History starts off. The package contains no download engine and starts no external settings panel.
