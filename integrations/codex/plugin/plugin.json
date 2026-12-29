@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "downloader-bridge",
+  "version": "0.1.2",
+  "description": "Manage explicitly requested local downloader tasks and preferences over stdio.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/downloader-bridge/SKILL.md",
+      "interface": {
+        "displayName": "Downloader Bridge",
+        "shortDescription": "Manage downloads through existing local apps",
+        "brandColor": "#126E63"
+      }
+    }
+  }
+}

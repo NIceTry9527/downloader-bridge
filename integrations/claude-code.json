@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "downloader-bridge": {
+      "command": "downloader-bridge",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "downloader-bridge-local",
+  "interface": {
+    "displayName": "Downloader Bridge"
+  },
+  "plugins": [
+    {
+      "name": "downloader-bridge",
+      "source": {
+        "source": "local",
+        "path": "./integrations/codex/plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

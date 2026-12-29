@@ -1,0 +1,9 @@
+[mcp_servers.downloader-bridge]
+command = "downloader-bridge"
+args = ["mcp"]
+startup_timeout_sec = 20
+tool_timeout_sec = 330
+# Optional per-host overrides. Leave unset for live preferences.
+# [mcp_servers.downloader-bridge.env]
+# DB_DOWNLOADER = "aria2"
+# DB_ARIA2_PORT = "6800"

@@ -1,0 +1,12 @@
+{
+  "name": "downloader-bridge",
+  "version": "0.1.2",
+  "description": "Control local downloaders.",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "onboardingSkill": "./skills/downloader-bridge/SKILL.md",
+  "interface": {
+    "displayName": "Downloader Bridge",
+    "shortDescription": "Control existing local downloaders"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "downloader-bridge",
+  "version": "0.1.2",
+  "description": "Local downloader control for MCP, CLI and DeepSeek Harness",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/dsh/index.js",
+  "bin": {
+    "downloader-bridge": "dist/cli/index.js"
+  },
+  "exports": {
+    ".": "./dist/dsh/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./core": "./dist/core/bridge.js"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "dist",
+    "client.js",
+    "locale",
+    "integrations",
+    ".agents/plugins/marketplace.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README*.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18.0",
+    "dsh": ">=0.2.3-alpha.4 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test --test-concurrency=1 tests/*.test.mjs",
+    "prepack": "npm run build",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.3.6"
+  },
+  "optionalDependencies": {
+    "@napi-rs/keyring": "2.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  }
+}
